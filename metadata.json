@@ -1,0 +1,6 @@
+{
+  "name": "Las Moritas",
+  "description": "Comida casera con sabor de hogar y banquetes para tus eventos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

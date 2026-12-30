@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-cream: #faf6ee;
+  --color-cream-soft: #fffdf8;
+  --color-lilac-surface: #eff2e8;
+  --color-lilac-border: #d9cfa9;
+  --color-lilac-ornament: #c49b45;
+
+  --color-morita: #146b3e;
+  --color-morita-dark: #0e4e2d;
+  --color-morita-ink: #1d2b22;
+  --color-morita-muted: #4c5d52;
+
+  --color-gold: #846017;
+  --color-gold-soft: #c49b45;
+  --color-gold-tint: #f6efd9;
+
+  --color-whatsapp: #146b3e;
+  --color-whatsapp-dark: #0e4e2d;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-cream);
+    color: var(--color-morita-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-morita-ink);
+    font-size: 17px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-morita);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
